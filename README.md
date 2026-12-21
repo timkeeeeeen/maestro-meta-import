@@ -10,6 +10,10 @@ python3 meta_import.py example.json --action lead --out delivery.csv
 
 The two ads spent $4,000 and received 120,000 impressions and 1,120 link clicks. Meta attributed 50 leads. Your CRM tells you how many qualified or booked a meeting.
 
+## Compare cost per lead with cost per held meeting
+
+The cheaper ad by lead cost can cost more per held meeting. [Read the worked example](lead-cost-vs-held-meetings.ipynb) or [run it in Colab](https://colab.research.google.com/github/timkeeeeeen/maestro-meta-import/blob/main/lead-cost-vs-held-meetings.ipynb). Change the fictional attendance counts to see when the decision flips. Keep real CRM records out of the shared notebook.
+
 ## Use your own data
 
 1. Export one ad account, one currency and one inclusive date range. Request ad-level totals for the whole period without breakdowns. Save all rows as a JSON array, or use a single complete response with a `data` array. If Meta returns a next page, collect every page and combine its rows first. Never include credentials or paging links in files you share.
