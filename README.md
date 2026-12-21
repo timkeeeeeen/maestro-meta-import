@@ -35,3 +35,7 @@ The converter rejects duplicate ad IDs, extra fields, invalid counts, reversed d
 ```sh
 python3 -m unittest -v
 ```
+
+## Troubleshooting
+
+Use [Discussions](https://github.com/timkeeeeeen/maestro-meta-import/discussions) for import questions. The [action count example](https://github.com/timkeeeeeen/maestro-meta-import/discussions/1) shows what happens when the selected action is missing. Please use fictional rows and omit credentials.
