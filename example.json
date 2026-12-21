@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "account_id": "act_100",
+      "campaign_id": "cmp_200",
+      "campaign_name": "Fictional Campaign",
+      "adset_id": "set_300",
+      "adset_name": "Fictional Ad Set",
+      "ad_id": "ad_501",
+      "ad_name": "Fictional ad_501",
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31",
+      "account_currency": "USD",
+      "spend": "2400.00",
+      "impressions": "80000",
+      "inline_link_clicks": "800",
+      "actions": [
+        {
+          "action_type": "link_click",
+          "value": "800"
+        },
+        {
+          "action_type": "lead",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "account_id": "act_100",
+      "campaign_id": "cmp_200",
+      "campaign_name": "Fictional Campaign",
+      "adset_id": "set_300",
+      "adset_name": "Fictional Ad Set",
+      "ad_id": "ad_502",
+      "ad_name": "Fictional ad_502",
+      "date_start": "2026-08-01",
+      "date_stop": "2026-08-31",
+      "account_currency": "USD",
+      "spend": "1600.00",
+      "impressions": "40000",
+      "inline_link_clicks": "320",
+      "actions": [
+        {
+          "action_type": "link_click",
+          "value": "320"
+        },
+        {
+          "action_type": "lead",
+          "value": "18"
+        }
+      ]
+    }
+  ]
+}
